@@ -262,6 +262,19 @@ not silently rewritten here. The gap table for that retrofit is
 held in the Phase 5 deliverable, not in this runbook, so this
 file stays a contract, not a status report.
 
+**Amendment, 2026-12-10 (Round 23.1):** the note above is now stale
+in one respect. Phase 9 retrofitted Inputs, Outputs, Success metrics,
+and a falsifier to the ten original agents on 28 Oct 2026 (e.g. commit
+`c9259e33`, "Phase 9: retrofit Inputs/Outputs/Success/falsifier to
+financial-analyst"), so the ten originals DO carry this contract's
+sections in their own files — the claim that they "do not yet carry
+this contract's sections" no longer holds. Round 23.1 completed the
+retrofit against the newer structural standard: all ten original agents
+now carry Identity, Mission, Core rules, Workflow, Deliverable format,
+Example prompt, Inputs, Outputs, Success metrics, Falsifier, and LLM
+flexibility, enforced by `tests/test_original_agents.py`. No other
+change to this contract.
+
 ## 9. Done when
 
 Every run under this contract is done when: the §1 Inputs

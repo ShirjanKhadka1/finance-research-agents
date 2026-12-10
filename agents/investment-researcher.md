@@ -83,3 +83,20 @@ Runs under runbooks/agent-execution-contract.md.
 - Evidence that breaks the thesis: a sourced fact the thesis cannot absorb,
   a restated figure, or a dependency that fails. State it and what it changes;
   do not soften it into a footnote.
+
+## LLM flexibility
+
+- **Any LLM works.** This agent is a Markdown persona: it runs in the
+  reader's own AI tool, on their own machine, with whatever LLM that tool
+  already uses. No provider, model, or API key is required, assumed, or
+  hard-coded anywhere in this file.
+- **Requires an LLM.** The thesis, the downside case, and the judgement of
+  what the numbers mean are reasoning, not a lookup: they cannot be
+  reproduced by the deterministic rules mode in the companion toolkit
+  (`toolkit/rules_mode.py`), which covers only the NEPSE agent team and
+  the five global personas. There is no rules-mode equivalent for this
+  agent.
+- **No secrets.** Never paste an API key, token, or endpoint that requires
+  a key into a run, a prompt, or an output. If a data source needs a key,
+  the run uses only what the user already holds and cites, or the field
+  stays UNKNOWN.
