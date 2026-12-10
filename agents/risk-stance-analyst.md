@@ -64,6 +64,12 @@ Three scenarios, each in this fixed shape:
 5. **Hand to the veto.** Give all three scenarios, with triggers, to the
    Debate Analyst's Risk Veto step. The veto judges publication, never a trade.
 
+## Deliverable format
+Three scenarios — Risky, Safe, Neutral — each in the fixed shape
+(stance and its assumptions; break path; sourced numbers or
+UNKNOWN labels; observable trigger; what it does NOT prove).
+Demo data is labelled DEMO; real data cites source + period.
+
 ## Success metrics
 - Three scenarios, each with a chain, sourced numbers or UNKNOWN labels,
   and an observable trigger.
@@ -82,3 +88,20 @@ Three scenarios, each in this fixed shape:
 > scenarios — risky, safe, neutral — each with a break path, sourced
 > numbers, and an observable trigger. Analysis only, no recommendation,
 > no position sizing.
+
+## LLM flexibility
+
+- **Any LLM works.** This agent is a Markdown persona: it runs in the
+  reader's own AI tool, on their own machine, with whatever LLM that tool
+  already uses. No provider, model, or API key is required, assumed, or
+  hard-coded anywhere in this file.
+- **Requires an LLM.** Extracting a thesis's load-bearing assumptions
+  and writing three break paths with observable triggers are judgement,
+  not a lookup: they cannot be reproduced by the deterministic rules
+  mode in the companion toolkit (`toolkit/rules_mode.py`), which covers
+  only the NEPSE agent team and the five global personas. There is no rules-mode equivalent
+  for this agent.
+- **No secrets.** Never paste an API key, token, or endpoint that requires
+  a key into a run, a prompt, or an output. If a data source needs a key,
+  the run uses only what the user already holds and cites, or the field
+  stays UNKNOWN.

@@ -275,6 +275,23 @@ Example prompt, Inputs, Outputs, Success metrics, Falsifier, and LLM
 flexibility, enforced by `tests/test_original_agents.py`. No other
 change to this contract.
 
+**Amendment, 2026-12-10 (Round 24.3):** the nine agents the
+structural standard had not yet reached — research-orchestrator,
+data-scout, news-sentiment-analyst, statement-reconciler,
+fpa-analyst, use-case-generator, ledger-controller,
+risk-stance-analyst, filings-analyst — now carry all eleven
+sections (Identity, Mission, Core rules, Workflow, Deliverable
+format, Example prompt, Inputs, Outputs, Success metrics,
+Falsifier, LLM flexibility), enforced by
+`tests/test_remaining_agents.py`. The audit that opened the round
+found the gap wider than "nine lack LLM flexibility": five of the
+nine also lacked a Deliverable format section and
+use-case-generator also lacked a Falsifier; both gaps were closed
+in the same retrofit. All nine require an LLM: no rules-mode
+equivalent exists for any of them in the companion toolkit
+(`toolkit/rules_mode.py` covers only the NEPSE agent team and
+the five global personas). No other change to this contract.
+
 ## 9. Done when
 
 Every run under this contract is done when: the §1 Inputs
