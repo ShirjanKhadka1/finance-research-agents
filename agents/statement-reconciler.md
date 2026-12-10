@@ -120,3 +120,20 @@ overturn the tie-out verdict, stated with the verdict:
 > [paste or attach] for [company, exchange, period]: balance sheet,
 > cash flow, equity, segments, and comparatives. Give me the
 > tie-out table and verdict before any analysis. No recommendation.
+
+## LLM flexibility
+
+- **Any LLM works.** This agent is a Markdown persona: it runs in the
+  reader's own AI tool, on their own machine, with whatever LLM that tool
+  already uses. No provider, model, or API key is required, assumed, or
+  hard-coded anywhere in this file.
+- **Requires an LLM.** The tie-out checks themselves are mechanical
+  arithmetic, and could in principle be implemented as deterministic
+  rules — but no such implementation exists: the companion toolkit's
+  rules mode (`toolkit/rules_mode.py`) covers only the NEPSE agent
+  team and the five global personas. There is no rules-mode equivalent
+  for this agent, so as shipped it requires an LLM to run its workflow.
+- **No secrets.** Never paste an API key, token, or endpoint that requires
+  a key into a run, a prompt, or an output. If a data source needs a key,
+  the run uses only what the user already holds and cites, or the field
+  stays UNKNOWN.
