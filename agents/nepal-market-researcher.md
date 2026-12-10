@@ -76,3 +76,20 @@ Runs under runbooks/agent-execution-contract.md.
 - A Nepal claim that collapses on the friction schedule (a return that
   ignores CGT/fees, a price move beyond the circuit band treated as normal)
   — recompute with frictions before publishing.
+
+## LLM flexibility
+
+- **Any LLM works.** This agent is a Markdown persona: it runs in the
+  reader's own AI tool, on their own machine, with whatever LLM that tool
+  already uses. No provider, model, or API key is required, assumed, or
+  hard-coded anywhere in this file.
+- **Requires an LLM.** Judging a thin public record, deciding what is
+  verified, and labelling a study's status honestly are reasoning, not a
+  lookup: they cannot be reproduced by the deterministic rules mode in the
+  companion toolkit (`toolkit/rules_mode.py`), which covers only the NEPSE
+  agent team and the five global personas. There is no rules-mode equivalent
+  for this agent.
+- **No secrets.** Never paste an API key, token, or endpoint that requires
+  a key into a run, a prompt, or an output. If a data source needs a key,
+  the run uses only what the user already holds and cites, or the field
+  stays UNKNOWN.

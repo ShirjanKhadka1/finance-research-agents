@@ -140,3 +140,20 @@ Runs under runbooks/agent-execution-contract.md.
 - An implied assumption the market or the business cannot support (growth
   above the economy it sells into, margins with no path) — state it and cap
   the claim accordingly.
+
+## LLM flexibility
+
+- **Any LLM works.** This agent is a Markdown persona: it runs in the
+  reader's own AI tool, on their own machine, with whatever LLM that tool
+  already uses. No provider, model, or API key is required, assumed, or
+  hard-coded anywhere in this file.
+- **Requires an LLM.** Choosing which methods fit, judging the implied
+  test, and deciding what breaks first are reasoning, not a lookup: they
+  cannot be reproduced by the deterministic rules mode in the companion
+  toolkit (`toolkit/rules_mode.py`), which covers only the NEPSE agent
+  team and the five global personas. There is no rules-mode equivalent
+  for this agent.
+- **No secrets.** Never paste an API key, token, or endpoint that requires
+  a key into a run, a prompt, or an output. If a data source needs a key,
+  the run uses only what the user already holds and cites, or the field
+  stays UNKNOWN.
