@@ -29,10 +29,10 @@
   "investment-analyst-toolkit": {
     "ci": "GitHub Actions Tests + check-numbers workflow (Round 3); scheduled-update workflow (Phase 3)",
     "live": "Live, public, main",
-    "tests_date": "2026-11-07",
-    "tests_evidence": "pytest run in a fresh clone, 7 Nov 2026, 250/250 passed (Merge 2026-11-07; coverage 94% per status.json)",
-    "tests_passed": 250,
-    "tests_total": 250,
+    "tests_date": "2026-12-15",
+    "tests_evidence": "pytest fast suite, 15 Dec 2026, 2438/2438 fast tests passing (per toolkit README; health-check extractor updated to read the 'fast tests' phrasing)",
+    "tests_passed": 2438,
+    "tests_total": 2438,
     "version": "0.8.0"
   },
   "nepal-market-research": {
