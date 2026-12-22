@@ -155,7 +155,7 @@ def extract_test_counts(readme_text):
     """
     return [
         (int(a), int(b))
-        for a, b in re.findall(r"(\d+)\s*/\s*(\d+)\s+tests(?:\s+passing)?",
+        for a, b in re.findall(r"(\d+)\s*/\s*(\d+)\s+(?:fast\s+)?tests(?:\s+passing)?",
                                 readme_text or "")
     ]
 
@@ -514,6 +514,8 @@ def selftest():
     assert extract_test_counts("no counts here") == []
     # Playbook README phrasing: 'tested by 6/6 tests' (no 'passing').
     assert extract_test_counts("8 templates, tested by 6/6 tests") == [(6, 6)]
+   # Toolkit README phrasing: '2438/2438 fast tests passing'.
+   assert extract_test_counts("2438/2438 fast tests passing (2026-12-15)") == [(2438, 2438)]
     # Skipped alert runs are ignored: the latest run is the skipped
     # Failure alert, the judged run is the next (successful) one.
     skipped_alert = {"name": "Failure alert", "conclusion": "skipped",
