@@ -60,6 +60,7 @@ jobs:
           RUN_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
           gh issue create \
+            --repo ShirjanKhadka1/finance-research-agents \
             --title "Scheduled run failed: ${RUN_NAME} #${RUN_NUMBER}" \
             --label "automation-failure" \
             --body "A scheduled workflow run failed.
