@@ -1,4 +1,4 @@
-# Daily health check — 2026-12-24 07:58 UTC
+# Daily health check — 2026-12-25 08:16 UTC
 
 > Research only. Not investment advice. This report is generated,
 > not hand-written. A value is only as good as its evidence label:
@@ -23,11 +23,11 @@ FAIL: 0 | UNKNOWN: 1 | PASS: 18
 | README counts: equity-research-playbook | PASS | README carries 6/6 matching evidence |
 | README counts: ShirjanKhadka1 | PASS | no counts in README, none in evidence (Markdown repo) |
 | workflow: finance-research-agents | PASS | no independent CI workflow by design; verification is this health report itself (roster, counts, links) |
-| workflow: investment-analyst-toolkit | PASS | latest completed run: pages build and deployment -> success (https://github.com/ShirjanKhadka1/investment-analyst-toolkit/actions/runs/51534071592) |
+| workflow: investment-analyst-toolkit | PASS | latest completed run: pages build and deployment -> success (https://github.com/ShirjanKhadka1/investment-analyst-toolkit/actions/runs/51748111367) |
 | workflow: financial-research-analyst-agent | UNKNOWN | no completed non-skipped workflow run found |
 | workflow: nepali-capital-market-research | PASS | latest completed run: CodeQL -> success (https://github.com/ShirjanKhadka1/nepali-capital-market-research/actions/runs/50826486340) |
-| data: freshness | PASS | latest run 20261224T071506Z is 0.7 hours old |
-| data: ledger | PASS | latest summary reports/daily/summary-20261224T071506Z.json parses; 2 symbol(s) fresh, accuracy stated per symbol |
+| data: freshness | PASS | latest run 20261225T073241Z is 0.7 hours old |
+| data: ledger | PASS | latest summary reports/daily/summary-20261225T073241Z.json parses; 2 symbol(s) fresh, accuracy stated per symbol |
 | internal links | PASS | 100 internal link(s) checked, none missing (external links not checked: excluded, see report) |
 | security config: investment-analyst-toolkit | PASS | codeql.yml + dependabot.yml present; actual enablement in GitHub settings is TO VERIFY in each repo's Security tab (API needs auth) |
 | security config: financial-research-analyst-agent | PASS | codeql.yml + dependabot.yml present; actual enablement in GitHub settings is TO VERIFY in each repo's Security tab (API needs auth) |
